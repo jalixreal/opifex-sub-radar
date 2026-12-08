@@ -1,0 +1,24 @@
+{
+  "name": "opifex-sub-radar",
+  "version": "1.0.0",
+  "description": "OPİFEX SUB RADAR - Certificate Transparency (crt.sh) kayıtlarından pasif olarak alt domainleri keşfeden savunma aracı",
+  "main": "opifex_sub_radar.js",
+  "bin": {
+    "opifex-sub-radar": "./opifex_sub_radar.js"
+  },
+  "scripts": {
+    "start": "node opifex_sub_radar.js"
+  },
+  "keywords": [
+    "osint",
+    "subdomain",
+    "crtsh",
+    "security",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
